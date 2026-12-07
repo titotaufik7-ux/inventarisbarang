@@ -1,0 +1,2 @@
+Taruh mysql-connector-j-*.jar dan semua JAR dari folder lib JasperReports di folder ini,
+lalu di NetBeans: klik kanan Libraries -> Add JAR/Folder -> pilih semua JAR tadi.
